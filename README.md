@@ -128,7 +128,7 @@ sgd_pred = sgd.predict(X_test)
 # Compare
 print("LinearRegression MSE:", mean_squared_error(y_test, lr_pred))
 print("SGDRegressor MSE:", mean_squared_error(y_test, sgd_pred))
-print("Developed by: Gayathri D")
+
 
 Developed by: 
 RegisterNumber:  
